@@ -1,4 +1,4 @@
-A proof of concept project to take a step towards free Internet. A customer rents out part of his/her CPU, Memory to an ISP and in return receives bandwidth. Customers who give more time receive more bandwidth.
+A Proof of Concept project to take a step closer towards free Internet. A customer can rent out part of their compute environment, including CPU and Memory to an Internet Service Provider (ISP) and in return receives bandwidth. Customers who provide more computing resources in return receive more network bandwidth.
 
 On the ISP side, the ISP server transfers a binary and some input data to the customer's computer. This binary and data represents work that could be out-sourced from commercial, academic, or scientific entities that require processing power for money. The binary is run on the input data and generates output. The output is transferred back to the ISP's server to be verified. Once verified, the client receives bandwidth allocation.
 
